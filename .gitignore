@@ -55,3 +55,15 @@ CodeCoverage/
 *.VisualState.xml
 TestResult.xml
 nunit-*.xml
+
+*.DS_Store
+*.idea
+*.github
+
+bin/
+obj/
+*.db
+*.db-shm
+*.db-wal
+
+appsettings.Development.json
